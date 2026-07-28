@@ -1,0 +1,6 @@
+2026-07-27 10:00:01 [INFO] Server started on port 8080
+2026-07-27 10:00:05 [DEBUG] Connecting to database...
+2026-07-27 10:00:12 [ERROR] Database connection failed: timeout
+2026-07-27 10:00:15 [info] Retrying database connection...
+2026-07-27 10:00:20 [ERROR] Database connection failed: access denied
+2026-07-27 10:01:00 [WARN] High memory usage detected
